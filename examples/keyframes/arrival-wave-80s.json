@@ -1,0 +1,53 @@
+{
+  "id": "arrival-wave",
+  "title": "Arrival - first day of school",
+  "milestone": "arrival",
+  "age": 5,
+  "character": "pip-the-kid",
+  "fps": 24,
+  "exposure": 2,
+  "duration_frames": 48,
+  "loop": false,
+  "style": "80s-cel",
+  "beats": [
+    { "at": 0, "name": "anticipation", "note": "the backpack is heavier than she is; she is not ready" },
+    { "at": 8, "name": "the wave", "note": "arm up, three waves, each smaller" },
+    { "at": 24, "name": "settle", "note": "she decides to go; the wave becomes a hold" },
+    { "at": 30, "name": "blink", "note": "one blink on the held face - the only life in the hold" }
+  ],
+  "layers": [
+    { "id": "bg", "type": "background", "note": "school door, morning light, painted backdrop, muted" },
+    { "id": "char", "type": "character", "note": "Pip, bright cel, one shadow tone" },
+    { "id": "fx", "type": "fx", "note": "door glow, dust motes, speed lines on the smear" },
+    { "id": "overlay", "type": "overlay", "note": "grain, gate weave, vignette, 1px chromatic aberration" }
+  ],
+  "frames": [
+    { "drawing": 1, "start": 0, "hold": 6, "kind": "key", "pose": "Pip age 5, too-big backpack, both hands on the straps, leaning back against its weight", "note": "hold 6 - let the weight read before anything moves" },
+    { "drawing": 2, "start": 6, "hold": 2, "kind": "breakdown", "pose": "grip tightens, chin lifts toward the door", "note": "direct, no inbetweens - a decision snap" },
+    { "drawing": 3, "start": 8, "hold": 4, "kind": "key", "pose": "right arm up, palm open, first wave", "note": "the arm is the only thing that moves; body stays on the held drawing" },
+    { "drawing": 4, "start": 12, "hold": 2, "kind": "inbetween", "pose": "wrist rotates out", "note": "on twos" },
+    { "drawing": 5, "start": 14, "hold": 2, "kind": "smear", "pose": "hand smeared to the left, two overlapping palms, motion streak", "note": "one smear drawing - the fastest point" },
+    { "drawing": 6, "start": 16, "hold": 4, "kind": "key", "pose": "second wave, smaller, elbow bent", "note": "hold 4 - waves get smaller, not faster" },
+    { "drawing": 7, "start": 20, "hold": 2, "kind": "inbetween", "pose": "third wave out, barely a wrist", "note": "" },
+    { "drawing": 8, "start": 22, "hold": 2, "kind": "inbetween", "pose": "third wave back in", "note": "" },
+    { "drawing": 9, "start": 24, "hold": 6, "kind": "key", "pose": "arm down, both hands on straps, chin set, facing the door", "note": "hold 6 - the settle; the story is decided" },
+    { "drawing": 10, "start": 30, "hold": 2, "kind": "inbetween", "pose": "eyes half closed", "note": "blink on the held face - 80s limited animation" },
+    { "drawing": 11, "start": 32, "hold": 2, "kind": "inbetween", "pose": "eyes closed, lashes down", "note": "" },
+    { "drawing": 12, "start": 34, "hold": 2, "kind": "inbetween", "pose": "eyes open, looking up at the door", "note": "" },
+    { "drawing": 13, "start": 36, "hold": 12, "kind": "hold", "pose": "final key held: small, resolute, backpack huge", "note": "hold 12 - end on the pose, let the grain move" }
+  ],
+  "fx": [
+    { "start": 8, "end": 24, "type": "glow", "params": { "color": "#ffd27a", "core": "#fff6e0", "falloff": 0.6, "exposure": 2, "note": "warm door light behind the wave" } },
+    { "start": 0, "end": 48, "type": "dust", "params": { "count": 14, "size": [1, 3], "color": "#f4e3bd", "exposure": 3, "note": "motes in the morning light" } },
+    { "start": 12, "end": 16, "type": "speed_lines", "params": { "count": 5, "color": "#1a1210", "opacity": 0.5, "exposure": 1, "note": "only on the smear" } }
+  ],
+  "camera": [
+    { "start": 0, "end": 48, "type": "push", "from": { "scale": 1.0, "x": 0, "y": 0 }, "to": { "scale": 1.05, "x": -2, "y": 0 }, "note": "slow push on the held keys" }
+  ],
+  "timing_chart": [
+    { "key": 1, "to": 2, "inbetweens": 0, "note": "snap" },
+    { "key": 3, "to": 6, "inbetweens": 1, "note": "the smear replaces the inbetween" },
+    { "key": 6, "to": 9, "inbetweens": 2, "note": "waves shrink" },
+    { "key": 9, "to": 13, "inbetweens": 3, "note": "blink only; body held" }
+  ]
+}

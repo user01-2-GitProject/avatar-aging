@@ -13,6 +13,11 @@ it can grow old.
 
 - `SKILL.md` — the full rules, tight version. Read this first.
 - `avatar-template.json` — blank package for a custom character.
+- `docs/` — the long-form guides:
+  - `USAGE.md` — install, read the age, render, milestones, turnover
+  - `INTEGRATIONS.md` — where this could plug into our own projects
+  - `USE-CASES.md` — how popular apps could use it
+  - `KEYFRAMES.md` — how milestone animation is specified at 80s cel quality
 - `presets/` — locked, ready-made characters:
   - `pip-the-kid.json` — Pip, the people default (starts at 5, lives to 100)
   - `caterpillar.json` — Marmalade, caterpillar to butterfly in ~2 weeks

@@ -1,0 +1,72 @@
+{
+  "id": "turnover-graduation",
+  "title": "The graduation - the red cap changes hands",
+  "milestone": "graduation_day",
+  "age": 100,
+  "character": "pip-the-kid",
+  "fps": 24,
+  "exposure": 2,
+  "duration_frames": 96,
+  "loop": false,
+  "style": "80s-cel",
+  "beats": [
+    { "at": 0, "name": "the elder", "note": "Pip at 100, silver curls, the old red cap in her hands" },
+    { "at": 8, "name": "the lift", "note": "she raises the cap - anticipation before a long hold" },
+    { "at": 16, "name": "the child", "note": "a 5-year-old with messy chestnut curls reaches up" },
+    { "at": 22, "name": "the handoff", "note": "two pairs of hands on one cap - the single inheritance" },
+    { "at": 32, "name": "the smile", "note": "the child wears it; the elder lets go" },
+    { "at": 38, "name": "the glow", "note": "warm light builds on twos, bursts on fours" },
+    { "at": 44, "name": "the star wipe", "note": "the 80s transition, committed, on twos" },
+    { "at": 50, "name": "generation + 1", "note": "new portrait at 5, same inheritance" }
+  ],
+  "layers": [
+    { "id": "bg", "type": "background", "note": "long garden table at golden hour, blurred family shapes, painted" },
+    { "id": "elder", "type": "character", "note": "Pip at 100 - silver curls, kind lines, never decrepit" },
+    { "id": "child", "type": "character", "note": "Pip at 5 - the arrival design, same anchors" },
+    { "id": "fx", "type": "fx", "note": "cap glow, star wipe, sparkles" },
+    { "id": "overlay", "type": "overlay", "note": "grain, gate weave, vignette, chromatic aberration" }
+  ],
+  "frames": [
+    { "drawing": 1, "start": 0, "hold": 8, "kind": "key", "pose": "elder seated, cap in her lap, both hands flat on it", "note": "hold 8 - the elder is unhurried" },
+    { "drawing": 2, "start": 8, "hold": 2, "kind": "inbetween", "pose": "fingers curl under the brim", "note": "" },
+    { "drawing": 3, "start": 10, "hold": 4, "kind": "key", "pose": "cap lifted to chest level, head tilted, eyes on the child", "note": "hold 4" },
+    { "drawing": 4, "start": 14, "hold": 2, "kind": "breakdown", "pose": "child's arm shoots up into frame, cropped at the wrist", "note": "the camera stays; the child enters the shot" },
+    { "drawing": 5, "start": 16, "hold": 4, "kind": "key", "pose": "child on tiptoe, fingers spread, face bright", "note": "hold 4 - the reach is the whole character" },
+    { "drawing": 6, "start": 20, "hold": 2, "kind": "breakdown", "pose": "four hands meet under the cap, elder above, child below", "note": "" },
+    { "drawing": 7, "start": 22, "hold": 6, "kind": "key", "pose": "handoff: the cap between them, both still", "note": "hold 6 - the inheritance is a still frame" },
+    { "drawing": 8, "start": 28, "hold": 4, "kind": "key", "pose": "child puts the cap on, too big, eyes hidden under the brim", "note": "hold 4" },
+    { "drawing": 9, "start": 32, "hold": 6, "kind": "key", "pose": "child tilts the cap up, grin; elder's hands fall away, smiling", "note": "hold 6 - the only two-character acting beat" },
+    { "drawing": 10, "start": 38, "hold": 2, "kind": "inbetween", "pose": "cap brim catches light; line of glow starts", "note": "" },
+    { "drawing": 11, "start": 40, "hold": 4, "kind": "key", "pose": "glow burst: cap white-hot at the brim, faces rim-lit", "note": "hold 4 with FX on fours - flicker, not smoothness" },
+    { "drawing": 12, "start": 44, "hold": 2, "kind": "breakdown", "pose": "star wipe enters from the left, five-point star, hard edge", "note": "on twos" },
+    { "drawing": 13, "start": 46, "hold": 2, "kind": "inbetween", "pose": "star wipe covers half the frame", "note": "" },
+    { "drawing": 14, "start": 48, "hold": 2, "kind": "inbetween", "pose": "star wipe covers the frame, edge leaving right", "note": "" },
+    { "drawing": 15, "start": 50, "hold": 10, "kind": "key", "pose": "new portrait: Pip at 5, red cap on, identical arrival pose to the original", "note": "hold 10 - let the audience recognize the loop" },
+    { "drawing": 16, "start": 60, "hold": 2, "kind": "inbetween", "pose": "blink half", "note": "" },
+    { "drawing": 17, "start": 62, "hold": 2, "kind": "inbetween", "pose": "blink closed", "note": "" },
+    { "drawing": 18, "start": 64, "hold": 2, "kind": "inbetween", "pose": "blink open", "note": "" },
+    { "drawing": 19, "start": 66, "hold": 4, "kind": "key", "pose": "wave, small, one hand - the arrival wave echoed", "note": "hold 4" },
+    { "drawing": 20, "start": 70, "hold": 2, "kind": "inbetween", "pose": "wave out", "note": "" },
+    { "drawing": 21, "start": 72, "hold": 4, "kind": "inbetween", "pose": "wave in", "note": "" },
+    { "drawing": 22, "start": 76, "hold": 20, "kind": "hold", "pose": "final key held: the new kid, cap too big, at the start of everything", "note": "hold 20 - end on the beginning" }
+  ],
+  "fx": [
+    { "start": 22, "end": 38, "type": "glow", "params": { "color": "#ff8a5c", "core": "#fff3d6", "falloff": 0.5, "exposure": 2, "note": "warm inheritance light on the cap" } },
+    { "start": 38, "end": 44, "type": "glow_burst", "params": { "color": "#ffd27a", "core": "#ffffff", "falloff": 0.9, "exposure": 4, "note": "multi-exposure burst, flickering on fours" } },
+    { "start": 44, "end": 50, "type": "star_wipe", "params": { "points": 5, "edge": "hard", "color": "#1a1210", "exposure": 2 } },
+    { "start": 50, "end": 96, "type": "sparkle", "params": { "count": 6, "color": "#ffd27a", "exposure": 3, "note": "a few sparkles in the new life" } }
+  ],
+  "camera": [
+    { "start": 0, "end": 22, "type": "push", "from": { "scale": 1.0 }, "to": { "scale": 1.06 }, "note": "creep in on the handoff" },
+    { "start": 22, "end": 38, "type": "hold", "from": { "scale": 1.06 }, "to": { "scale": 1.06 }, "note": "camera holds for the acting" },
+    { "start": 50, "end": 96, "type": "pull", "from": { "scale": 1.04 }, "to": { "scale": 1.0 }, "note": "settle back for the new generation" }
+  ],
+  "timing_chart": [
+    { "key": 1, "to": 3, "inbetweens": 1, "note": "slow lift" },
+    { "key": 5, "to": 7, "inbetweens": 1, "note": "hands meet" },
+    { "key": 7, "to": 9, "inbetweens": 1, "note": "the handoff holds; only the child moves" },
+    { "key": 9, "to": 11, "inbetweens": 1, "note": "glow build" },
+    { "key": 11, "to": 15, "inbetweens": 2, "note": "wipe" },
+    { "key": 15, "to": 22, "inbetweens": 3, "note": "blink and wave on the held body" }
+  ]
+}

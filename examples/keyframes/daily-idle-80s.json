@@ -1,0 +1,44 @@
+{
+  "id": "daily-idle",
+  "title": "Daily idle - today's clothes, one breath, one blink",
+  "milestone": null,
+  "age": null,
+  "character": "any",
+  "fps": 24,
+  "exposure": 2,
+  "duration_frames": 24,
+  "loop": true,
+  "style": "80s-cel",
+  "beats": [
+    { "at": 0, "name": "blink", "note": "the fastest beat goes first - it reads as life" },
+    { "at": 8, "name": "breathe in", "note": "shoulders only; the outfit moves with them" },
+    { "at": 14, "name": "breathe out", "note": "slower than the inhale" },
+    { "at": 21, "name": "settle", "note": "back to the first pose - the loop closes" }
+  ],
+  "layers": [
+    { "id": "bg", "type": "background", "note": "flat warm paper, one shadow, no detail" },
+    { "id": "char", "type": "character", "note": "current stage portrait, today's clothes" },
+    { "id": "fx", "type": "fx", "note": "none - an idle is not a show" },
+    { "id": "overlay", "type": "overlay", "note": "grain, gate weave, vignette" }
+  ],
+  "frames": [
+    { "drawing": 1, "start": 0, "hold": 5, "kind": "key", "pose": "neutral, eyes open, weight even", "note": "the loop's home pose - must match drawing 9" },
+    { "drawing": 2, "start": 5, "hold": 1, "kind": "inbetween", "pose": "eyelids half", "note": "blink on ones - the only on-ones drawing" },
+    { "drawing": 3, "start": 6, "hold": 1, "kind": "inbetween", "pose": "eyes closed", "note": "" },
+    { "drawing": 4, "start": 7, "hold": 1, "kind": "inbetween", "pose": "eyelids half, opening", "note": "" },
+    { "drawing": 5, "start": 8, "hold": 4, "kind": "key", "pose": "neutral again, chest starting to rise", "note": "" },
+    { "drawing": 6, "start": 12, "hold": 3, "kind": "inbetween", "pose": "inhale peak: shoulders up 1px, cloth lifts", "note": "on threes - calm" },
+    { "drawing": 7, "start": 15, "hold": 3, "kind": "breakdown", "pose": "top of the breath, tiny hold at the peak", "note": "" },
+    { "drawing": 8, "start": 18, "hold": 3, "kind": "inbetween", "pose": "exhale: shoulders down, cloth settles", "note": "" },
+    { "drawing": 9, "start": 21, "hold": 3, "kind": "key", "pose": "neutral, eyes open, weight even", "note": "identical to drawing 1 - the loop closes; 24 total" }
+  ],
+  "fx": [],
+  "camera": [
+    { "start": 0, "end": 24, "type": "hold", "from": { "scale": 1.0 }, "to": { "scale": 1.0 }, "note": "no camera move in an idle" }
+  ],
+  "timing_chart": [
+    { "key": 1, "to": 5, "inbetweens": 3, "note": "blink" },
+    { "key": 5, "to": 7, "inbetweens": 1, "note": "inhale" },
+    { "key": 7, "to": 9, "inbetweens": 1, "note": "exhale, slower" }
+  ]
+}
