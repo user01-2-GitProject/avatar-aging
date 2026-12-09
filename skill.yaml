@@ -1,5 +1,5 @@
 name: "avatar_aging"
 title: "Avatar Aging"
-description: "Give any bot or agent avatar a persistent age that grows in real time — one day equals one year — with visible life stages, so the avatar lives alongside its user and leaving the harness means leaving it behind."
+description: "Produce consistent aging avatar stills and prompt-generated motion from approved plush and butterfly references."
 category: "Work and knowledge"
 include_in_prompt: false

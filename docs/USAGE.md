@@ -1,5 +1,7 @@
 # Using Avatar Aging
 
+> **Earlier design reference.** This document describes the original prototype. For the current draft, start with [SKILL.md](../SKILL.md) and its linked references. The earlier ages, milestones, and turnover rules are not instructions for the current skill.
+
 A practical guide to installing, reading, and living with an aging avatar.
 The rules are in `SKILL.md`; this doc is the how-to.
 

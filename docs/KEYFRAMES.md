@@ -1,5 +1,7 @@
 # Keyframes - Specifying Milestone Animation
 
+> **Earlier design reference.** This document describes the original prototype. For the current draft, start with [SKILL.md](../SKILL.md) and its linked references. The earlier ages, milestones, and turnover rules are not instructions for the current skill.
+
 Milestones are **pre-drawn and inspected - no exceptions**. A keyframe file
 is the spec between the prompt and the finished animation: every drawing,
 its hold, its purpose, the FX, and the camera. An animator (or an image
