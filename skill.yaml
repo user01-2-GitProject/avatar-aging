@@ -1,5 +1,5 @@
 name: "avatar_aging"
 title: "Avatar Aging"
-description: "Produce consistent aging avatar stills and prompt-generated motion from approved plush and butterfly references."
+description: "Produce consistent aging avatar stills and prompt-generated motion from approved character references, with plush, butterfly, and sunflower options."
 category: "Work and knowledge"
 include_in_prompt: false

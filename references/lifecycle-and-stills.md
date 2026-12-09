@@ -14,6 +14,8 @@ Make 17 full-body stills per human option, 34 across left and right. The five **
 
 Approve 01, 09, and 17 as identity anchors first. Use the original identity source and adjacent approved anchors for new stills, rather than chaining each new generation from the last. The references are guides, not a substitute for 34 validated stills. Keep exact ages and dates out of the artwork, captions, and interface. Avoid props or events that announce an exact age, such as first car keys.
 
+The 17-still budget and visual anchors above are for the plush pair. For the optional sunflower, use the [plant-specific anchors](sunflower.md), with the same gallery handoff and 60-day cap. The human years-per-day pace and first-day roll do not define the flower's stages; plant stage dates and replacement-pool membership are still open.
+
 ## The host's clock
 
 A host with persistent storage can use this skill to choose a still on open. A skill file alone does not run in the background or maintain a clock across applications. Record one start date and one stored assignment, and do not invent a prior start date if the record is absent. Keep calendar calculations and any still thresholds internal. Normal pace is one avatar year per real day, with an absolute maximum of 60 elapsed days. Use the final portrait at the cap; do not bring an older 95-day preset timeline forward.

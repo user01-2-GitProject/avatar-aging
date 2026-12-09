@@ -1,6 +1,6 @@
 ---
 name: avatar-aging
-description: Produce consistent aging avatar stills and prompt-generated milestone clips from approved plush or butterfly references. Use when creating a life sequence, generating its poses or clips, or reviewing continuity between stages.
+description: Produce consistent aging avatar stills and prompt-generated milestone clips from approved character references, including the plush pair, butterfly, and sunflower. Use when creating a life sequence, generating its poses or clips, or reviewing continuity between stages.
 ---
 
 # Avatar Aging
@@ -11,6 +11,7 @@ Make a little character that changes while nobody is looking. The picture stays 
 
 - Human options: [full-body plush study](assets/full-body-plush.png). Left is a boy, right is a girl. Keep them visibly distinct without names, age numbers, labels, or a backstory. The sheet is a visual reference, not a finished frame library.
 - Optional butterfly: [six-pose inked sheet](assets/marmalade-cel.png). Use the approved order from egg to open wings. Keep the amber eyes, gold-tipped antennae, and cream stripe where the anatomy permits; the stripe becomes the wing band.
+- Optional sunflower: [design and prompt guide](references/sunflower.md). Keep it recognizable in a small avatar and archive the bowed seed head. No approved sunflower images yet.
 - Read [Lifecycle and stills](references/lifecycle-and-stills.md) for age selection, frame counts, and gallery turnover.
 - Read [Generate motion from prompts](references/prompt-motion.md) for the baseline motions, proposed weekly gestures and milestones, and the first movement test.
 
