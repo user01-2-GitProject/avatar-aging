@@ -1,5 +1,7 @@
 # Use Cases in Popular Apps
 
+> **Earlier design reference.** This document describes the original prototype. For the current draft, start with [SKILL.md](../SKILL.md) and its linked references. The earlier ages, milestones, and turnover rules are not instructions for the current skill.
+
 How the avatar-aging pattern maps onto products people already use. None of
 these are endorsements - they are fits: where a persistent, time-earned
 identity would change the relationship.

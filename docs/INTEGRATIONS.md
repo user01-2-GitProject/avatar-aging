@@ -1,5 +1,7 @@
 # Integration Survey - Our Own Projects
 
+> **Earlier design reference.** This document describes the original prototype. For the current draft, start with [SKILL.md](../SKILL.md) and its linked references. The earlier ages, milestones, and turnover rules are not instructions for the current skill.
+
 Where aging avatars could plug into the things we already build. Each entry
 names the real surface in the code, what would age, and the smallest
 honest hook.
