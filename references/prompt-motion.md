@@ -45,6 +45,8 @@ The difference should come from the movement, not a sad face or a camera cue.
 
 The owner still needs to choose the gestures and dates before production. For the optional butterfly, its existing six-pose order is a separate reference: if asked to make an emergence clip after approval, hold a beat on the wet wings before they open.
 
+The [optional sunflower](sunflower.md) uses plant motion instead of walking, sitting, or standing. Its prompt examples are for review; the flower's exact gestures and dates still need approval.
+
 ## Accept only when
 
 - Hair and both feet stay inside the frame, and screen scale does not jump.
